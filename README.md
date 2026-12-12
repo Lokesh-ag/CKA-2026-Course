@@ -43,8 +43,6 @@ New days every **Wednesday and Saturday**.
 
 Plan: Days 1-6 Docker → 7-11 Kubernetes basics → 12-26 running and scheduling apps → 27-29 storage → 30-38 security → 39-49 extending + networking (Gateway API) → 50-60 cluster lifecycle, troubleshooting, mock exam.
 
-**Bonus (come back after Day 10):** [What changed in 2026 + practice cluster](Ep01-What-Changed-and-Lab-Setup/) — uses a kind cluster, so do it once you know the basics.
-
 ## How to use this repo
 
 ```bash
