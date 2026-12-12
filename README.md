@@ -4,7 +4,7 @@
 
 Free, hands-on prep for the **Certified Kubernetes Administrator (CKA)** exam as it runs in **2026**, from the YouTube channel **[Berlin Tech Diaries](https://www.youtube.com/@berlintechdiaries)**.
 
-Every episode has its own folder with the commands, YAML and a **fix-it task** (a broken cluster for you to repair), because troubleshooting is 30% of the exam.
+A 60-day course for complete beginners: we start with Docker, then add one Kubernetes component at a time. Every day has its own folder with the commands, YAML and a small task. Later days add **fix-it tasks** (a broken cluster for you to repair), because troubleshooting is 30% of the exam.
 
 ▶️ **Playlist:** CKA 2026: Zero to Certified on [Berlin Tech Diaries](https://www.youtube.com/@berlintechdiaries/playlists)
 
@@ -31,24 +31,28 @@ Source: [Linux Foundation CKA page](https://training.linuxfoundation.org/certifi
 
 **New since the old exam:** Helm, Kustomize, Gateway API, CRDs and operators, extension interfaces (CNI, CSI, CRI), HA control plane, workload autoscaling. The community Ingress NGINX controller was [retired in March 2026](https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/), so this course teaches the Gateway API properly.
 
-## Episodes
+## Days
 
-| # | Episode | Video | Folder |
+New days every **Wednesday and Saturday**.
+
+| Day | Topic | Video | Folder |
 |---|---|---|---|
-| 1 | What changed in 2026, exam format, study plan, practice cluster | [Watch](https://youtu.be/rfIkJ5xv-gM) | [Ep01](Ep01-What-Changed-and-Lab-Setup/) |
-| 2 | What happens when you run `kubectl apply` (architecture) | coming soon | |
-| 3 | Pods, YAML and kubectl speed | coming soon | |
+| 0 | Course intro: the exam in 2026 and the 60-day plan | [Watch](https://youtu.be/WLahG028I0Q) | [Day-00](Day-00-Course-Intro/) |
+| 1 | Containers vs virtual machines, your first container | coming soon | |
+| 2 | Docker images and registries | coming soon | |
 
-Planned modules: Workloads & Scheduling → Services & Networking (incl. Gateway API) → Storage → Cluster Architecture (RBAC, kubeadm, upgrades, Helm, operators) → Troubleshooting → full timed mock exam.
+Plan: Days 1-6 Docker → 7-11 Kubernetes basics → 12-26 running and scheduling apps → 27-29 storage → 30-38 security → 39-49 extending + networking (Gateway API) → 50-60 cluster lifecycle, troubleshooting, mock exam.
+
+**Bonus (come back after Day 10):** [What changed in 2026 + practice cluster](Ep01-What-Changed-and-Lab-Setup/) — uses a kind cluster, so do it once you know the basics.
 
 ## How to use this repo
 
 ```bash
 git clone https://github.com/Lokesh-ag/CKA-2026-Course.git
-cd CKA-2026-Course/Ep01-What-Changed-and-Lab-Setup
+cd CKA-2026-Course/Day-00-Course-Intro
 ```
 
-You need Docker (or Podman), `kubectl` and [kind](https://kind.sigs.k8s.io/) for the practice cluster. Later episodes also build a real cluster with kubeadm.
+Day 1 shows how to install Docker. `kubectl` and [kind](https://kind.sigs.k8s.io/) come on Day 10. Later days also build a real cluster with kubeadm.
 
 ## Stay connected
 
