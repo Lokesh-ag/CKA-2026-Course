@@ -38,7 +38,7 @@ New days every **Wednesday and Saturday**.
 | Day | Topic | Video | Folder |
 |---|---|---|---|
 | 0 | Course intro: the exam in 2026 and the 60-day plan | [Watch](https://youtu.be/WLahG028I0Q) | [Day-00](Day-00-Course-Intro/) |
-| 1 | Containers vs virtual machines, your first container | Wed 16 Dec | [Day-01](Day-01-Containers-vs-VMs/) |
+| 1 | Containers vs virtual machines, your first container | [Watch](https://youtu.be/Ua5Bpw01Q9o) | [Day-01](Day-01-Containers-vs-VMs/) |
 | 2 | Docker images and registries | coming soon | |
 
 Plan: Days 1-6 Docker → 7-11 Kubernetes basics → 12-26 running and scheduling apps → 27-29 storage → 30-38 security → 39-49 extending + networking (Gateway API) → 50-60 cluster lifecycle, troubleshooting, mock exam.
