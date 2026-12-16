@@ -1,6 +1,6 @@
 # Day 1: Containers vs Virtual Machines, and Your First Container
 
-▶️ **Video:** coming Wednesday 16 December 2026, 17:00 Berlin time (link added here when it is live)
+▶️ **Video:** https://youtu.be/Ua5Bpw01Q9o
 
 ## What you learn
 - Why containers exist: the "it works on my machine" problem.
