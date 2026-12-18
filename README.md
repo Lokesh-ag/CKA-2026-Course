@@ -41,6 +41,7 @@ New days every **Wednesday and Saturday**.
 | 1 | Containers vs virtual machines, your first container | [Watch](https://youtu.be/Ua5Bpw01Q9o) | [Day-01](Day-01-Containers-vs-VMs/) |
 | 2 | Docker images and your first Dockerfile | coming Sat 19 Dec | [Day-02](Day-02-Images-and-First-Dockerfile/) |
 | 3 | Dockerfile deep dive (CMD vs ENTRYPOINT, layer order) | coming Wed 23 Dec | [Day-03](Day-03-Dockerfile-Deep-Dive/) |
+| 4 | Multi-stage builds, distroless and .dockerignore | coming Sat 26 Dec | [Day-04](Day-04-Multi-Stage-Builds/) |
 
 Plan: Days 1-6 Docker → 7-11 Kubernetes basics → 12-26 running and scheduling apps → 27-29 storage → 30-38 security → 39-49 extending + networking (Gateway API) → 50-60 cluster lifecycle, troubleshooting, mock exam.
 
