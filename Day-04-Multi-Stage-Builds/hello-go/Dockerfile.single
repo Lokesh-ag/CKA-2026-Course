@@ -1,0 +1,7 @@
+# Day 4: the single-stage way (about 900 MB)
+FROM golang:1.26
+WORKDIR /src
+COPY . .
+RUN go build -o /hello .
+EXPOSE 8080
+CMD ["/hello"]
