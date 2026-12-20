@@ -1,6 +1,6 @@
 # Day 2: Docker Images and Your First Dockerfile
 
-▶️ **Video:** coming Saturday 19 Dec 2026, 17:00 Berlin
+▶️ **Video:** https://youtu.be/aYH7ByJRq44
 
 ## What you learn
 - What an image really is: a stack of **read-only layers** plus a little config (command, port, env).
