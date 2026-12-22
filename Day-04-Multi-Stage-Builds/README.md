@@ -1,6 +1,6 @@
 # Day 4: Multi-Stage Builds, Distroless and .dockerignore
 
-▶️ **Video:** coming Saturday 26 Dec 2026, 17:00 Berlin
+▶️ **Video:** https://youtu.be/E3slMaWll3U (public Saturday 26 Dec 2026, 17:00 Berlin)
 
 ## What you learn
 - Why image size matters in Kubernetes: every node pulls the image, and every extra tool is something to patch.
