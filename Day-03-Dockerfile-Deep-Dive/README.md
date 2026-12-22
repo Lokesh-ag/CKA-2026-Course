@@ -1,6 +1,6 @@
 # Day 3: Dockerfile Deep Dive
 
-▶️ **Video:** coming Wednesday 23 Dec 2026, 17:00 Berlin
+▶️ **Video:** https://youtu.be/6yxA7mX3JGU (public Wednesday 23 Dec 2026, 17:00 Berlin)
 
 ## What you learn
 - The Dockerfile instructions you will actually use: `FROM`, `RUN`, `COPY`, `ENV`, `ARG`, `WORKDIR`, `USER`, `EXPOSE`, `CMD`, `ENTRYPOINT`.
