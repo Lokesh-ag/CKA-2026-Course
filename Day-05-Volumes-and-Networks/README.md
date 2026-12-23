@@ -1,6 +1,6 @@
 # Day 5: Docker Volumes and Networks
 
-▶️ **Video:** coming Wednesday 30 Dec 2026, 17:00 Berlin
+▶️ **Video:** https://youtu.be/vpI07vNKJmM (public Wednesday 30 Dec 2026, 17:00 Berlin)
 
 ## What you learn
 - Why data disappears: the container's writable layer is deleted with the container.
