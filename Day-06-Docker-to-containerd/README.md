@@ -1,6 +1,6 @@
 # Day 6: From Docker to containerd (OCI, CRI, crictl)
 
-▶️ **Video:** coming Saturday 2 Jan 2027, 17:00 Berlin
+▶️ **Video:** https://youtu.be/kCmDZn5QlkE (public Saturday 2 Jan 2027, 17:00 Berlin)
 
 ## What you learn
 - What really happens on `docker run`: docker CLI → dockerd → **containerd** → **runc** → Linux kernel (namespaces + cgroups).
