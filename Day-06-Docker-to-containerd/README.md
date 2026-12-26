@@ -90,4 +90,4 @@ crictl ps -a
 
 Solution: [solution.md](solution.md).
 
-⬅️ [Day 5](../Day-05-Volumes-and-Networks/) · ➡️ Day 7: why Kubernetes
+⬅️ [Day 5](../Day-05-Volumes-and-Networks/) · ➡️ [Day 7: why Kubernetes](../Day-07-Why-Kubernetes/)
