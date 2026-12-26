@@ -33,7 +33,7 @@ Source: [Linux Foundation CKA page](https://training.linuxfoundation.org/certifi
 
 ## Days
 
-New days every **Wednesday and Saturday**.
+New days every **Tuesday, Wednesday, Friday and Saturday** (from 6 Jan 2027).
 
 | Day | Topic | Video | Folder |
 |---|---|---|---|
@@ -44,6 +44,9 @@ New days every **Wednesday and Saturday**.
 | 4 | Multi-stage builds, distroless and .dockerignore | [Watch](https://youtu.be/E3slMaWll3U) (Sat 26 Dec) | [Day-04](Day-04-Multi-Stage-Builds/) |
 | 5 | Docker volumes and networks | [Watch](https://youtu.be/vpI07vNKJmM) (Wed 30 Dec) | [Day-05](Day-05-Volumes-and-Networks/) |
 | 6 | From Docker to containerd (OCI, CRI, crictl) | [Watch](https://youtu.be/kCmDZn5QlkE) (Sat 2 Jan) | [Day-06](Day-06-Docker-to-containerd/) |
+| 7 | Why Kubernetes: 4 problems and desired state | coming Wed 6 Jan | [Day-07](Day-07-Why-Kubernetes/) |
+| 8 | Kubernetes architecture, one part at a time | coming Fri 8 Jan | [Day-08](Day-08-Kubernetes-Architecture/) |
+| 9 | What happens when you create a Deployment | coming Sat 9 Jan | [Day-09](Day-09-What-Happens-On-Create/) |
 
 Plan: Days 1-6 Docker → 7-11 Kubernetes basics → 12-26 running and scheduling apps → 27-29 storage → 30-38 security → 39-49 extending + networking (Gateway API) → 50-60 cluster lifecycle, troubleshooting, mock exam.
 
