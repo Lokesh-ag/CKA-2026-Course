@@ -1,6 +1,6 @@
 # Day 9: What happens when you create a Deployment
 
-▶️ **Video:** coming Saturday 9 Jan 2027, 17:00 Berlin
+▶️ **Video:** https://youtu.be/1_VfG82CtIg (public Saturday 9 Jan 2027, 17:00 Berlin)
 
 ## The 8 steps
 

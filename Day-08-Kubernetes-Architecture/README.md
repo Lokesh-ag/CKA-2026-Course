@@ -1,6 +1,6 @@
 # Day 8: Kubernetes architecture
 
-▶️ **Video:** coming Friday 8 Jan 2027, 17:00 Berlin
+▶️ **Video:** https://youtu.be/qRTeEGsgiac (public Friday 8 Jan 2027, 17:00 Berlin)
 
 ## What you learn
 - A cluster = **control plane** (the brain: decides) + **worker nodes** (the muscle: run your apps).
