@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: broken-indent
+spec:
+  containers:
+  - name: web
+    image: nginx:1.29
+     imagePullPolicy: IfNotPresent

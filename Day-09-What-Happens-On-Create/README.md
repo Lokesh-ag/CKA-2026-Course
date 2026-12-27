@@ -88,4 +88,4 @@ docker rm -f $(docker ps -aq --filter label=tinyk8s) etcd
 
 Solution: [solution.md](solution.md).
 
-⬅️ [Day 8](../Day-08-Kubernetes-Architecture/) · ➡️ Day 10: your lab, kind and kubectl
+⬅️ [Day 8](../Day-08-Kubernetes-Architecture/) · ➡️ [Day 10: your lab, kind and kubectl](../Day-10-Your-Lab-kind-and-kubectl/)

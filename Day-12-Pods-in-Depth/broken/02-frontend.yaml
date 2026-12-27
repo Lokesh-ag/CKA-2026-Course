@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: frontend
+  namespace: day12
+spec:
+  containers:
+  - name: web
+    image: ngnix:1.29
