@@ -1,6 +1,6 @@
 # Day 13: ReplicaSets and Deployments
 
-▶️ **Video:** coming Saturday 16 Jan 2027, 17:00 Berlin
+▶️ **Video:** https://youtu.be/CT3po0yatcQ (public Saturday 16 Jan 2027, 17:00 Berlin)
 
 ## Who owns what
 
