@@ -1,6 +1,6 @@
 # Day 10: Your lab, kind and kubectl
 
-▶️ **Video:** https://youtu.be/XZyvloavx3o (public Tuesday 12 Jan 2027, 17:00 Berlin)
+▶️ **Video:** https://youtu.be/XZyvloavx3o (public Wednesday 6 Jan 2027, 17:00 Berlin)
 
 From today you have a real cluster: 3 Kubernetes v1.37 nodes running as Docker containers on your laptop, made with [kind](https://kind.sigs.k8s.io/) (Kubernetes in Docker). Every day from now on uses this cluster, so keep it.
 

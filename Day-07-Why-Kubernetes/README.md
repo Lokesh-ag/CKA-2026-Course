@@ -1,6 +1,6 @@
 # Day 7: Why Kubernetes
 
-▶️ **Video:** https://youtu.be/fqweVdO3FQ0 (public Wednesday 6 Jan 2027, 17:00 Berlin)
+▶️ **Video:** https://youtu.be/fqweVdO3FQ0 (public Friday 1 Jan 2027, 17:00 Berlin)
 
 ## What you learn
 - The **4 problems** an orchestrator solves once you run many containers on many servers: **scheduling** (where should it run?), **self-healing** (crashes, hangs, dead servers), **scaling** behind one stable address, and **rolling updates** without downtime.

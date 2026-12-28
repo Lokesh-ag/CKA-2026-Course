@@ -1,6 +1,6 @@
 # Day 12: Pods in depth
 
-▶️ **Video:** https://youtu.be/z6cyQCBbjhM (public Friday 15 Jan 2027, 17:00 Berlin)
+▶️ **Video:** https://youtu.be/z6cyQCBbjhM (public Saturday 9 Jan 2027, 17:00 Berlin)
 
 ## The pod life cycle
 

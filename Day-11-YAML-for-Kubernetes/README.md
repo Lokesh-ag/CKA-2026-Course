@@ -1,6 +1,6 @@
 # Day 11: YAML for Kubernetes
 
-▶️ **Video:** https://youtu.be/086cdqxa3Ms (public Wednesday 13 Jan 2027, 17:00 Berlin)
+▶️ **Video:** https://youtu.be/086cdqxa3Ms (public Friday 8 Jan 2027, 17:00 Berlin)
 
 ## YAML in three rules
 
